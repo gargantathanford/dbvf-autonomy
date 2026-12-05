@@ -15,7 +15,7 @@ The record for each stage (tests, results, lessons) is in `docs/stages/`.
 | 1 | `stage-1` | `link.py`, `vehicle_state.py` | SITL + QGC at the same time | done ([record](docs/stages/01-link.md)) |
 | 2 | `stage-2` | `upload_mission.py` (GM-1 test mission 0) | SITL: takeoff, land; stop on mode change | done ([record](docs/stages/02-mission.md)) |
 | 3 | `stage-3` | `fm1.py` (FM-1 legs, GO input) | SITL: H, D, GO, H | done ([record](docs/stages/03-fm1.md)) |
-| 4 | | `set_magnet.py` | bench, props off: PWM 1000/1800 us at the magnet, also after disarm |done ([record] docs/stages/04-magnet.md) |
+| 4 | | `set_magnet.py` | bench, props off: PWM 1000/1800 us at the magnet, also after disarm |done ([record] (docs/stages/04-magnet.md)) |
 | 5 | | `vision.py`, `apriltag_offset_error.py`, `pinpoint.py` | `pytest` + sample images | |
 | 6 | | `set_velocity_setpoint.py`, `states.py` (pickup track) | SITL with fake detections | |
 | 7 | | dropoff track, attempt timer, `main.py` | SITL, then low flight with a safety pilot | |
